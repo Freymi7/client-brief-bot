@@ -1,0 +1,37 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+*.session.lock
+secrets/
+*_sa.json
+*token*.json
+*subscribers*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+data/in/
+data/out/
+node_modules/
+logs/
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.cursor/
+.windsurf/
+.claude/
+.DS_Store
+Thumbs.db
